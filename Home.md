@@ -1,2 +1,1 @@
-Welcome to the ios-rep wiki!
- Цель проекта
+Welcome to the wiki of our project!
